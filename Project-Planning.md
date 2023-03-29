@@ -4,7 +4,10 @@ The aim of this project is to re-analyze the data from the paper "The draft geno
 The DNA used for the genomic analysis was sampled from the Musang King cultivar. The RNA used for the transcriptomic analysis was sampled from fruit arils, stems, roots, and leaves from the different _Durio zibethinus_ cultivars Musang King, Monthong, and Puang Manee.
 
 # Software and Analyses
-The [software x] will be used to do y analysis...
+The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also bes used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be corrected using Illumina reads and the software Pilon. Mapping will be done by the software BWA. Assembly quality assessment will done using Quast.
+
+To make the transcriptome assembly, the software Trinity will be used.
+
 
 Paper IV - Tean Teh et al. 2017
 Basic analyses:
@@ -12,7 +15,6 @@ Basic analyses:
 ● Genome assembly of PacBio reads.
 ● Correct the assembly with Illumina reads.
 ● Assembly quality assessment.
-26
 ● Structural and functional annotation.
 ● Differential expression analyses.
 
@@ -27,14 +29,16 @@ Extra analyses:
 
 # Time Frame
 
-| Date | Step | Run time |
-| ------------- |:-------------:| -----:|
-| 29/3      | Project Planning | - |
-| 13/4 | Genome Assembly     |  ??? |
-| 14/4 | Compulsatory computer lab    |  ??? |
-| 25/4 | Annotation     |  ??? |
-| 2/5 | Compulsatory computer lab    |  ??? |
-| 10/5 | RNA mapping     |  ??? |
+| Date | Step |
+| ------------- |:-------------:|
+| 29/3      | Project Planning |
+| 13/4 | Genome Assembly     |
+| 14/4 | Compulsatory computer lab    |
+| 25/4 | Annotation     |
+| 2/5 | Compulsatory computer lab    |
+| 10/5 | RNA mapping     |
+| 17/5 | Hand in presentation and GitHub respository      |
+
 
 
 # Data Management Plan
