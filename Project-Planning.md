@@ -21,3 +21,4 @@ The software Trimmomatic will be used for trimming the reads before the assembly
 
 
 # Data Management Plan
+Metadata will be stored in a spreadsheet in Google docs. Code and data will be stored in separate from each other, and code will be kept in a repository with version control on GitHub. Files will have informative names in order to easily identify them, preferably with dates and time in the beginning of the name. Data files will be stored compressed due to limited resources. 
