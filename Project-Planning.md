@@ -26,6 +26,15 @@ Extra analyses:
 ● Transcriptome assembly.
 
 # Time Frame
-Make a cute table and stuff...
+
+| Date | Step | Run time |
+| ------------- |:-------------:| -----:|
+| 29/3      | Project Planning | - |
+| 13/4 | Genome Assembly     |  ??? |
+| 14/4 | Compulsatory computer lab    |  ??? |
+| 25/4 | Annotation     |  ??? |
+| 2/5 | Compulsatory computer lab    |  ??? |
+| 10/5 | RNA mapping     |  ??? |
+
 
 # Data Management Plan
