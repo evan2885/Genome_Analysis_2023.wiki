@@ -1,1 +1,2 @@
-Welcome to the Genome_Analysis_2023 wiki!
+This project is about re-analyzing data from the article "The draft genome of tropical fruit durian (Durio zibethinus)" by Tean Teh, Lim, Han Yong et al. 
+The article can be found here: https://www.nature.com/articles/ng.3972
