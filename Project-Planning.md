@@ -6,7 +6,7 @@ The DNA used for the genomic analysis was sampled from the Musang King cultivar.
 # Software and Analyses
 The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also be used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be corrected using Illumina reads and the software Pilon. Mapping will be done by the software BWA. Assembly quality assessment will done using Quast. EggNOGmapper will be used for functional annotation and BRAKER will be used for structural annotation. 
 
-![]()
+![workflow image](https://github.com/evan2885/Genome_Analysis_2023/blob/main/GA.drawio.png)
 
 # Time Frame
 
