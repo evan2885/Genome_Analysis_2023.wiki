@@ -4,7 +4,7 @@ The aim of this project is to re-analyze the data from the paper "The draft geno
 The DNA used for the genomic analysis was sampled from the Musang King cultivar. The RNA used for the transcriptomic analysis was sampled from fruit arils, stems, roots, and leaves from the different _Durio zibethinus_ cultivars Musang King, Monthong, and Puang Manee.
 
 # Software and Analyses
-The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also be used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be corrected using Illumina reads and the software Pilon. Mapping will be done by the software BWA. Assembly quality assessment will done using Quast. EggNOGmapper will be used for functional annotation and BRAKER will be used for structural annotation. 
+The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also be used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be mapped using Illumina reads and the software BWA. Pilon will tehn be used to correct the assembly. Assembly quality assessment will done using Quast. Afterwards, RepearMasker will be used to mask repeats in the assembly. EggNOGmapper will be used for functional annotation and BRAKER will be used for structural annotation. 
 
 ![workflow image](https://github.com/evan2885/Genome_Analysis_2023/blob/main/GA.drawio.png)
 
@@ -23,4 +23,4 @@ The software Trimmomatic will be used for trimming the reads before the assembly
 
 
 # Data Management Plan
-Metadata will be stored in a spreadsheet in Google docs. Code and data will be stored in separate from each other, and code will be kept in a repository with version control on GitHub. Files will have informative names in order to easily identify them, preferably with dates and time in the beginning of the name. Data files will be stored compressed due to limited resources. 
+Metadata will be stored in a spreadsheet in Google docs. Code and data will be stored in separate from each other, and code will be kept in a repository with version control on GitHub. Files will have informative names in order to easily identify them, with a number in the beginning to show when in the workflow the analysis happened, and also the name of the program that was used. Data files will be stored compressed due to limited resources. 
