@@ -4,7 +4,9 @@ The aim of this project is to re-analyze the data from the paper "The draft geno
 The DNA used for the genomic analysis was sampled from the Musang King cultivar. The RNA used for the transcriptomic analysis was sampled from fruit arils, stems, roots, and leaves from the different _Durio zibethinus_ cultivars Musang King, Monthong, and Puang Manee.
 
 # Software and Analyses
-The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also be used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be corrected using Illumina reads and the software Pilon. Mapping will be done by the software BWA. Assembly quality assessment will done using Quast. EggNOGmapper will be used for functional annotation and BRAKER will be used for structural annotation. To make the transcriptome assembly, the software Trinity will be used.
+The software Trimmomatic will be used for trimming the reads before the assembly. The genome assembly will then be done by the software Canu using PacBio reads. Canu will also be used for quality control of the PacBio reads, while FastQC will be used for quality control of the Illumina reads. Errors in the assembly will then be corrected using Illumina reads and the software Pilon. Mapping will be done by the software BWA. Assembly quality assessment will done using Quast. EggNOGmapper will be used for functional annotation and BRAKER will be used for structural annotation. 
+
+![]()
 
 # Time Frame
 
