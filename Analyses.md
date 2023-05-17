@@ -11,3 +11,5 @@
 ## QUAST ##
 
 ## REPEATMASKER
+
+## STAR
