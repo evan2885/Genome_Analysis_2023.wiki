@@ -1,15 +1,23 @@
-## FASTQC ## 
+## FASTQC
 
-## CANU ## 
+## CANU 
 
-## TRIMMOMATIC ##
+## TRIMMOMATIC
 
-## BWA ##
+## BWA
 
-## PILON ##
+## PILON
 
-## QUAST ##
+## QUAST
 
 ## REPEATMASKER
 
 ## STAR
+
+## BRAKER
+
+## EGGNOGGMAPPER
+
+## HTSEQ
+
+## DESEQ2
